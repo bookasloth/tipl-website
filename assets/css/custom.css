@@ -6,10 +6,6 @@
   animation: horizontal-slide-from-left-to-right linear 10s infinite;
 }
 
-/* =========================
-   TIMEWHEEL TEXT COLORS
-========================= */
-
 @keyframes horizontal-slide-from-right-to-left {
   from {
     transform: translateX(0);
@@ -46,17 +42,17 @@
   }
 }
 
-@keyframes rotate-360 {
-  0% {
+@keyframes rotate-360{
+  0%{
     transform: rotate(0deg)
   }
 
-  100% {
+  100%{
     transform: rotate(360deg)
   }
 }
 
-.rotate-360 {
+.rotate-360{
   animation: rotate-360 20s linear infinite;
 }
 
@@ -64,3 +60,4 @@
 input:checked~.toggle_dot {
   transform: translateX(100%);
 }
+

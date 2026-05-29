@@ -44,7 +44,7 @@ html,
   -moz-tab-size: 4;
   /* 3 */
   -o-tab-size: 4;
-  tab-size: 4;
+     tab-size: 4;
   /* 3 */
   font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   /* 4 */
@@ -89,7 +89,7 @@ Add the correct text decoration in Chrome, Edge, and Safari.
 
 abbr:where([title]) {
   -webkit-text-decoration: underline dotted;
-  text-decoration: underline dotted;
+          text-decoration: underline dotted;
 }
 
 /*
@@ -151,10 +151,6 @@ Add the correct font size in all browsers.
 
 small {
   font-size: 80%;
-}
-
-span {
-  font-family: "Plus Jakarta Sans", sans-serif;
 }
 
 /*
@@ -380,8 +376,7 @@ textarea {
 2. Set the default placeholder color to the user's configured gray 400 color.
 */
 
-input::-moz-placeholder,
-textarea::-moz-placeholder {
+input::-moz-placeholder, textarea::-moz-placeholder {
   opacity: 1;
   /* 1 */
   color: #9ca3af;
@@ -450,7 +445,7 @@ video {
 }
 
 body,
-.page-wrapper {
+  .page-wrapper {
   min-height: 100vh;
   font-family: Inter, sans-serif;
   font-size: 1.125rem;
@@ -462,11 +457,11 @@ body,
 /* Default Heading */
 
 h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
   font-family: Plus Jakarta Sans, sans-serif;
   font-weight: 800;
   line-height: 1.05;
@@ -552,7 +547,7 @@ h6 {
 }
 
 a,
-button {
+  button {
   transition-property: all;
   transition-duration: 300ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -566,9 +561,7 @@ p:last-child {
   margin-bottom: 0px;
 }
 
-*,
-::before,
-::after {
+*, ::before, ::after {
   --tw-border-spacing-x: 0;
   --tw-border-spacing-y: 0;
   --tw-translate-x: 0;
@@ -578,19 +571,19 @@ p:last-child {
   --tw-skew-y: 0;
   --tw-scale-x: 1;
   --tw-scale-y: 1;
-  --tw-pan-x: ;
-  --tw-pan-y: ;
-  --tw-pinch-zoom: ;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
   --tw-scroll-snap-strictness: proximity;
-  --tw-gradient-from-position: ;
-  --tw-gradient-via-position: ;
-  --tw-gradient-to-position: ;
-  --tw-ordinal: ;
-  --tw-slashed-zero: ;
-  --tw-numeric-figure: ;
-  --tw-numeric-spacing: ;
-  --tw-numeric-fraction: ;
-  --tw-ring-inset: ;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
   --tw-ring-offset-width: 0px;
   --tw-ring-offset-color: #fff;
   --tw-ring-color: rgb(59 130 246 / 0.5);
@@ -598,24 +591,24 @@ p:last-child {
   --tw-ring-shadow: 0 0 #0000;
   --tw-shadow: 0 0 #0000;
   --tw-shadow-colored: 0 0 #0000;
-  --tw-blur: ;
-  --tw-brightness: ;
-  --tw-contrast: ;
-  --tw-grayscale: ;
-  --tw-hue-rotate: ;
-  --tw-invert: ;
-  --tw-saturate: ;
-  --tw-sepia: ;
-  --tw-drop-shadow: ;
-  --tw-backdrop-blur: ;
-  --tw-backdrop-brightness: ;
-  --tw-backdrop-contrast: ;
-  --tw-backdrop-grayscale: ;
-  --tw-backdrop-hue-rotate: ;
-  --tw-backdrop-invert: ;
-  --tw-backdrop-opacity: ;
-  --tw-backdrop-saturate: ;
-  --tw-backdrop-sepia: ;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
 }
 
 ::backdrop {
@@ -628,19 +621,19 @@ p:last-child {
   --tw-skew-y: 0;
   --tw-scale-x: 1;
   --tw-scale-y: 1;
-  --tw-pan-x: ;
-  --tw-pan-y: ;
-  --tw-pinch-zoom: ;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
   --tw-scroll-snap-strictness: proximity;
-  --tw-gradient-from-position: ;
-  --tw-gradient-via-position: ;
-  --tw-gradient-to-position: ;
-  --tw-ordinal: ;
-  --tw-slashed-zero: ;
-  --tw-numeric-figure: ;
-  --tw-numeric-spacing: ;
-  --tw-numeric-fraction: ;
-  --tw-ring-inset: ;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
   --tw-ring-offset-width: 0px;
   --tw-ring-offset-color: #fff;
   --tw-ring-color: rgb(59 130 246 / 0.5);
@@ -648,24 +641,24 @@ p:last-child {
   --tw-ring-shadow: 0 0 #0000;
   --tw-shadow: 0 0 #0000;
   --tw-shadow-colored: 0 0 #0000;
-  --tw-blur: ;
-  --tw-brightness: ;
-  --tw-contrast: ;
-  --tw-grayscale: ;
-  --tw-hue-rotate: ;
-  --tw-invert: ;
-  --tw-saturate: ;
-  --tw-sepia: ;
-  --tw-drop-shadow: ;
-  --tw-backdrop-blur: ;
-  --tw-backdrop-brightness: ;
-  --tw-backdrop-contrast: ;
-  --tw-backdrop-grayscale: ;
-  --tw-backdrop-hue-rotate: ;
-  --tw-backdrop-invert: ;
-  --tw-backdrop-opacity: ;
-  --tw-backdrop-saturate: ;
-  --tw-backdrop-sepia: ;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
 }
 
 .container {
@@ -1148,149 +1141,6 @@ p:last-child {
   background-color: rgb(25 25 25 / var(--tw-bg-opacity));
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity));
-}
-
-/* =========================
-   IS TW ORANGE
-   #FE5100
-========================= */
-
-.is-tw-orange {
-  --tw-border-opacity: 1;
-  border-color: rgb(254 81 0 / var(--tw-border-opacity));
-  --tw-bg-opacity: 1;
-  background-color: rgb(254 81 0 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(15 17 17 / var(--tw-text-opacity));
-}
-
-.is-tw-orange:hover {
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(254 81 0 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-orange {
-  --tw-border-opacity: 1;
-  border-color: rgb(254 81 0 / var(--tw-border-opacity));
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(254 81 0 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-orange:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(254 81 0 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(15 17 17 / var(--tw-text-opacity));
-}
-
-
-/* =========================
-   IS TW GREEN
-   #4AB765
-========================= */
-
-.is-tw-green {
-  --tw-border-opacity: 1;
-  border-color: rgb(74 183 101 / var(--tw-border-opacity));
-  --tw-bg-opacity: 1;
-  background-color: rgb(74 183 101 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(242 242 242 / var(--tw-text-opacity));
-}
-
-.is-tw-green:hover {
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(74 183 101 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-green {
-  --tw-border-opacity: 1;
-  border-color: rgb(74 183 101 / var(--tw-border-opacity));
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(74 183 101 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-green:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(74 183 101 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(242 242 242 / var(--tw-text-opacity));
-}
-
-
-/* =========================
-   IS TW YELLOW
-   #FFCC1C
-========================= */
-
-.is-tw-yellow {
-  --tw-border-opacity: 1;
-  border-color: rgb(255 204 28 / var(--tw-border-opacity));
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 204 28 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(15 17 17 / var(--tw-text-opacity));
-}
-
-.is-tw-yellow:hover {
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(255 204 28 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-yellow {
-  --tw-border-opacity: 1;
-  border-color: rgb(255 204 28 / var(--tw-border-opacity));
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(255 204 28 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-yellow:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 204 28 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(15 17 17 / var(--tw-text-opacity));
-}
-
-
-/* =========================
-   IS TW BLUE
-   #269CEF
-========================= */
-
-.is-tw-blue {
-  --tw-border-opacity: 1;
-  border-color: rgb(38 156 239 / var(--tw-border-opacity));
-  --tw-bg-opacity: 1;
-  background-color: rgb(38 156 239 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(242 242 242 / var(--tw-text-opacity));
-}
-
-.is-tw-blue:hover {
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(38 156 239 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-blue {
-  --tw-border-opacity: 1;
-  border-color: rgb(38 156 239 / var(--tw-border-opacity));
-  background-color: transparent;
-  --tw-text-opacity: 1;
-  color: rgb(38 156 239 / var(--tw-text-opacity));
-}
-
-.is-outline-tw-blue:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(38 156 239 / var(--tw-bg-opacity));
-  --tw-text-opacity: 1;
-  color: rgb(242 242 242 / var(--tw-text-opacity));
 }
 
 .is-rounded {
@@ -2572,17 +2422,17 @@ p:last-child {
 
 .columns-1 {
   -moz-columns: 1;
-  columns: 1;
+       columns: 1;
 }
 
 .break-inside-auto {
   -moz-column-break-inside: auto;
-  break-inside: auto;
+       break-inside: auto;
 }
 
 .break-inside-avoid {
   -moz-column-break-inside: avoid;
-  break-inside: avoid;
+       break-inside: avoid;
 }
 
 .grid-flow-col {
@@ -2739,97 +2589,97 @@ p:last-child {
 
 .gap-x-1 {
   -moz-column-gap: 0.25rem;
-  column-gap: 0.25rem;
+       column-gap: 0.25rem;
 }
 
 .gap-x-10 {
   -moz-column-gap: 2.5rem;
-  column-gap: 2.5rem;
+       column-gap: 2.5rem;
 }
 
 .gap-x-12 {
   -moz-column-gap: 3rem;
-  column-gap: 3rem;
+       column-gap: 3rem;
 }
 
 .gap-x-16 {
   -moz-column-gap: 4rem;
-  column-gap: 4rem;
+       column-gap: 4rem;
 }
 
 .gap-x-2 {
   -moz-column-gap: 0.5rem;
-  column-gap: 0.5rem;
+       column-gap: 0.5rem;
 }
 
 .gap-x-20 {
   -moz-column-gap: 5rem;
-  column-gap: 5rem;
+       column-gap: 5rem;
 }
 
 .gap-x-3 {
   -moz-column-gap: 0.75rem;
-  column-gap: 0.75rem;
+       column-gap: 0.75rem;
 }
 
 .gap-x-4 {
   -moz-column-gap: 1rem;
-  column-gap: 1rem;
+       column-gap: 1rem;
 }
 
 .gap-x-5 {
   -moz-column-gap: 1.25rem;
-  column-gap: 1.25rem;
+       column-gap: 1.25rem;
 }
 
 .gap-x-6 {
   -moz-column-gap: 1.5rem;
-  column-gap: 1.5rem;
+       column-gap: 1.5rem;
 }
 
 .gap-x-8 {
   -moz-column-gap: 2rem;
-  column-gap: 2rem;
+       column-gap: 2rem;
 }
 
 .gap-x-\[10px\] {
   -moz-column-gap: 10px;
-  column-gap: 10px;
+       column-gap: 10px;
 }
 
 .gap-x-\[15px\] {
   -moz-column-gap: 15px;
-  column-gap: 15px;
+       column-gap: 15px;
 }
 
 .gap-x-\[17px\] {
   -moz-column-gap: 17px;
-  column-gap: 17px;
+       column-gap: 17px;
 }
 
 .gap-x-\[200px\] {
   -moz-column-gap: 200px;
-  column-gap: 200px;
+       column-gap: 200px;
 }
 
 .gap-x-\[22px\] {
   -moz-column-gap: 22px;
-  column-gap: 22px;
+       column-gap: 22px;
 }
 
 .gap-x-\[30px\] {
   -moz-column-gap: 30px;
-  column-gap: 30px;
+       column-gap: 30px;
 }
 
 .gap-x-\[50px\] {
   -moz-column-gap: 50px;
-  column-gap: 50px;
+       column-gap: 50px;
 }
 
 .gap-x-\[60px\] {
   -moz-column-gap: 60px;
-  column-gap: 60px;
+       column-gap: 60px;
 }
 
 .gap-y-1 {
@@ -3524,12 +3374,12 @@ p:last-child {
 
 .object-cover {
   -o-object-fit: cover;
-  object-fit: cover;
+     object-fit: cover;
 }
 
 .object-top {
   -o-object-position: top;
-  object-position: top;
+     object-position: top;
 }
 
 .p-0 {
@@ -4221,36 +4071,6 @@ p:last-child {
   color: rgb(255 201 0 / var(--tw-text-opacity));
 }
 
-
-
-/* TW ORANGE */
-.text-is-tw-orange {
-  --tw-text-opacity: 1;
-  color: rgb(254 81 0 / var(--tw-text-opacity));
-}
-
-
-/* TW GREEN */
-.text-is-tw-green {
-  --tw-text-opacity: 1;
-  color: rgb(74 183 101 / var(--tw-text-opacity));
-}
-
-
-/* TW YELLOW */
-.text-is-tw-yellow {
-  --tw-text-opacity: 1;
-  color: rgb(255 204 28 / var(--tw-text-opacity));
-}
-
-
-/* TW BLUE */
-.text-is-tw-blue {
-  --tw-text-opacity: 1;
-  color: rgb(38 156 239 / var(--tw-text-opacity));
-}
-
-
 .text-\[\#0000FF\] {
   --tw-text-opacity: 1;
   color: rgb(0 0 255 / var(--tw-text-opacity));
@@ -4458,13 +4278,13 @@ p:last-child {
 }
 
 .shadow-\[0_4px_80px_0_rgba\(0\2c 0\2c 0\2c 0\.08\)\] {
-  --tw-shadow: 0 4px 80px 0 rgba(0, 0, 0, 0.08);
+  --tw-shadow: 0 4px 80px 0 rgba(0,0,0,0.08);
   --tw-shadow-colored: 0 4px 80px 0 var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
 .shadow-\[0_4px_80px_0px_rgba\(0\2c 0\2c 0\2c 0\.06\)\] {
-  --tw-shadow: 0 4px 80px 0px rgba(0, 0, 0, 0.06);
+  --tw-shadow: 0 4px 80px 0px rgba(0,0,0,0.06);
   --tw-shadow-colored: 0 4px 80px 0px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
@@ -4770,7 +4590,7 @@ p:last-child {
   align-items: center;
   justify-content: center;
   -moz-column-gap: 2.75rem;
-  column-gap: 2.75rem;
+       column-gap: 2.75rem;
 }
 
 .breadcrumb-nav li {
@@ -5714,19 +5534,19 @@ p:last-child {
 }
 
 .hover\:shadow-\[0_4px_60px_0_rgba\(10\2c 16\2c 47\2c 0\.06\)\]:hover {
-  --tw-shadow: 0 4px 60px 0 rgba(10, 16, 47, 0.06);
+  --tw-shadow: 0 4px 60px 0 rgba(10,16,47,0.06);
   --tw-shadow-colored: 0 4px 60px 0 var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
 .hover\:shadow-\[0_4px_60px_rgba\(10\2c 16\2c 47\2c 0\.08\)\]:hover {
-  --tw-shadow: 0 4px 60px rgba(10, 16, 47, 0.08);
+  --tw-shadow: 0 4px 60px rgba(10,16,47,0.08);
   --tw-shadow-colored: 0 4px 60px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
 .hover\:shadow-\[0_4px_80px_rgba\(0\2c 0\2c 0\2c 0\.06\)\]:hover {
-  --tw-shadow: 0 4px 80px rgba(0, 0, 0, 0.06);
+  --tw-shadow: 0 4px 80px rgba(0,0,0,0.06);
   --tw-shadow-colored: 0 4px 80px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
@@ -6205,7 +6025,7 @@ p:last-child {
 
   .md\:columns-2 {
     -moz-columns: 2;
-    columns: 2;
+         columns: 2;
   }
 
   .md\:grid-cols-2 {
@@ -6233,7 +6053,7 @@ p:last-child {
   }
 
   .md\:grid-cols-\[1fr_minmax\(0\2c 0\.5fr\)\] {
-    grid-template-columns: 1fr minmax(0, 0.5fr);
+    grid-template-columns: 1fr minmax(0,0.5fr);
   }
 
   .md\:grid-cols-\[1fr_minmax\(0\2c _0\.6fr\)\] {
@@ -6257,7 +6077,7 @@ p:last-child {
   }
 
   .md\:grid-cols-\[minmax\(0\2c 0\.5fr\)_1fr\] {
-    grid-template-columns: minmax(0, 0.5fr) 1fr;
+    grid-template-columns: minmax(0,0.5fr) 1fr;
   }
 
   .md\:flex-row {
@@ -6302,10 +6122,10 @@ p:last-child {
 
   .md\:gap-x-\[100px\] {
     -moz-column-gap: 100px;
-    column-gap: 100px;
+         column-gap: 100px;
   }
 
-  .md\:divide-x> :not([hidden])~ :not([hidden]) {
+  .md\:divide-x > :not([hidden]) ~ :not([hidden]) {
     --tw-divide-x-reverse: 0;
     border-right-width: calc(1px * var(--tw-divide-x-reverse));
     border-left-width: calc(1px * calc(1 - var(--tw-divide-x-reverse)));
@@ -6704,7 +6524,7 @@ p:last-child {
 
   .lg\:columns-3 {
     -moz-columns: 3;
-    columns: 3;
+         columns: 3;
   }
 
   .lg\:grid-cols-2 {
@@ -6800,7 +6620,7 @@ p:last-child {
   }
 
   .lg\:grid-cols-\[minmax\(0\2c 0\.4fr\)_1fr\] {
-    grid-template-columns: minmax(0, 0.4fr) 1fr;
+    grid-template-columns: minmax(0,0.4fr) 1fr;
   }
 
   .lg\:grid-cols-\[minmax\(0\2c _0\.7fr\)\2c _1fr\] {
@@ -6889,17 +6709,17 @@ p:last-child {
 
   .lg\:gap-x-10 {
     -moz-column-gap: 2.5rem;
-    column-gap: 2.5rem;
+         column-gap: 2.5rem;
   }
 
   .lg\:gap-x-16 {
     -moz-column-gap: 4rem;
-    column-gap: 4rem;
+         column-gap: 4rem;
   }
 
   .lg\:gap-x-20 {
     -moz-column-gap: 5rem;
-    column-gap: 5rem;
+         column-gap: 5rem;
   }
 
   .lg\:gap-y-10 {
@@ -7347,7 +7167,7 @@ p:last-child {
   }
 
   .xl\:grid-cols-\[1fr_minmax\(0\2c 0\.7fr\)\] {
-    grid-template-columns: 1fr minmax(0, 0.7fr);
+    grid-template-columns: 1fr minmax(0,0.7fr);
   }
 
   .xl\:grid-cols-\[1fr_minmax\(0\2c _0\.6fr\)\] {
@@ -7488,37 +7308,37 @@ p:last-child {
 
   .xl\:gap-x-20 {
     -moz-column-gap: 5rem;
-    column-gap: 5rem;
+         column-gap: 5rem;
   }
 
   .xl\:gap-x-24 {
     -moz-column-gap: 6rem;
-    column-gap: 6rem;
+         column-gap: 6rem;
   }
 
   .xl\:gap-x-40 {
     -moz-column-gap: 10rem;
-    column-gap: 10rem;
+         column-gap: 10rem;
   }
 
   .xl\:gap-x-44 {
     -moz-column-gap: 11rem;
-    column-gap: 11rem;
+         column-gap: 11rem;
   }
 
   .xl\:gap-x-\[100px\] {
     -moz-column-gap: 100px;
-    column-gap: 100px;
+         column-gap: 100px;
   }
 
   .xl\:gap-x-\[110px\] {
     -moz-column-gap: 110px;
-    column-gap: 110px;
+         column-gap: 110px;
   }
 
   .xl\:gap-x-\[94px\] {
     -moz-column-gap: 94px;
-    column-gap: 94px;
+         column-gap: 94px;
   }
 
   .xl\:gap-y-20 {
@@ -7829,11 +7649,11 @@ p:last-child {
   }
 
   .xxl\:grid-cols-\[minmax\(0\2c 0\.33fr\)_1fr\] {
-    grid-template-columns: minmax(0, 0.33fr) 1fr;
+    grid-template-columns: minmax(0,0.33fr) 1fr;
   }
 
   .xxl\:grid-cols-\[minmax\(0\2c 0\.4fr\)_1fr\] {
-    grid-template-columns: minmax(0, 0.4fr) 1fr;
+    grid-template-columns: minmax(0,0.4fr) 1fr;
   }
 
   .xxl\:justify-between {
@@ -7882,42 +7702,42 @@ p:last-child {
 
   .xxl\:gap-x-20 {
     -moz-column-gap: 5rem;
-    column-gap: 5rem;
+         column-gap: 5rem;
   }
 
   .xxl\:gap-x-32 {
     -moz-column-gap: 8rem;
-    column-gap: 8rem;
+         column-gap: 8rem;
   }
 
   .xxl\:gap-x-56 {
     -moz-column-gap: 14rem;
-    column-gap: 14rem;
+         column-gap: 14rem;
   }
 
   .xxl\:gap-x-\[104px\] {
     -moz-column-gap: 104px;
-    column-gap: 104px;
+         column-gap: 104px;
   }
 
   .xxl\:gap-x-\[134px\] {
     -moz-column-gap: 134px;
-    column-gap: 134px;
+         column-gap: 134px;
   }
 
   .xxl\:gap-x-\[146px\] {
     -moz-column-gap: 146px;
-    column-gap: 146px;
+         column-gap: 146px;
   }
 
   .xxl\:gap-x-\[185px\] {
     -moz-column-gap: 185px;
-    column-gap: 185px;
+         column-gap: 185px;
   }
 
   .xxl\:gap-x-\[220px\] {
     -moz-column-gap: 220px;
-    column-gap: 220px;
+         column-gap: 220px;
   }
 
   .xxl\:gap-y-\[60px\] {
